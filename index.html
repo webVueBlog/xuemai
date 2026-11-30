@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238e2f2a'/%3E%3Cpath d='M12 44h12V32h14V20h14' fill='none' stroke='white' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>学脉 XueMai · 教材同步学习内容平台</title>
+<meta name="description" content="学脉:覆盖小学、初中、高中、大学的教材同步学习内容平台。按 学段—年级—科目—教材版本—章节 组织,提供知识框架、学霸笔记、重难点、易错点、典型例题分步讲解、教材习题答案与举一反三练习。">
+<link rel="stylesheet" href="css/style.css?v=25">
+</head>
+<body>
+<div class="xm-shell">
+
+  <aside class="xm-sidebar">
+    <div class="xm-brand">
+      <span class="xm-brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h7v-6h6V8h5"/></svg>
+      </span>
+      <span class="xm-brand-text">
+        <span class="xm-brand-name">学脉</span>
+        <span class="xm-brand-tag">MVP</span>
+      </span>
+      <span class="xm-brand-sub">跟着课本的脉络学</span>
+    </div>
+
+    <nav class="xm-nav" aria-label="主导航">
+      <div class="xm-nav-group">工作台</div>
+      <a class="xm-nav-item" href="#/browse" data-nav data-nav-id="browse">
+        <span class="xm-nav-ico" data-ico="book"></span>浏览内容
+      </a>
+      <a class="xm-nav-item" href="#/admin" data-nav data-nav-id="admin">
+        <span class="xm-nav-ico" data-ico="list"></span>内容管理
+      </a>
+      <div class="xm-nav-group">资料</div>
+      <a class="xm-nav-item" href="docs/06-功能验收标准.md" target="_blank">
+        <span class="xm-nav-ico" data-ico="external"></span>验收文档
+      </a>
+      <a class="xm-nav-item" href="resources/教材资源索引.md" target="_blank">
+        <span class="xm-nav-ico" data-ico="shield"></span>资源索引
+      </a>
+    </nav>
+
+    <div class="xm-side-utility">
+      <div class="xm-utility-row"><span class="xm-dot xm-dot-ok"></span>本机数据 · localStorage</div>
+      <div class="xm-utility-row dim">v0.1.0 · 不含登录/支付/评论/社交</div>
+    </div>
+  </aside>
+
+  <div class="xm-workarea">
+    <div class="notice-strip" id="globalNotice" hidden>
+      <span class="notice-pill">内容合规</span>
+      种子数据中所有「教材同步字段」(章节名、例题/习题编号与题干原文)均处于 <b>待核对</b> 状态,仅供格式与流程演示;须以对应纸质教材逐字核对后方可标记为「已核对」。
+      <button class="btn btn-mini" id="noticeClose" type="button">知道了</button>
+    </div>
+
+    <main id="app" class="xm-page" aria-live="polite">
+      <div class="page-loading">正在载入学脉…</div>
+    </main>
+
+    <footer class="xm-footer">
+      <span>学脉 XueMai · 最小可用原型 · 仅含内容浏览与基础内容管理</span>
+      <span class="dim">教材同步内容以「待核对/已核对」状态明示</span>
+    </footer>
+  </div>
+
+</div>
+
+<script src="js/data.js?v=25"></script>
+<script src="js/icons.js?v=25"></script>
+<script src="js/render.js?v=25"></script>
+<script src="js/app.js?v=25"></script>
+</body>
+</html>
